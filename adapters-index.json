@@ -2,11 +2,33 @@
   "schema": 1,
   "payload": {
     "channel": "stable",
-    "generatedAt": "2026-12-06T08:48:24.045Z",
+    "generatedAt": "2026-12-06T09:32:14.042Z",
     "keyId": "k1",
-    "latest": "1.21.43.21",
-    "minApp": "1.1.10",
+    "latest": "1.21.43.22",
+    "minApp": "1.1.12",
     "releases": [
+      {
+        "adapters": "1.21.43.22",
+        "commit": "6d852ca3372713fbc2edabc6fab977cc905f8247",
+        "upstream": "https://github.com/five-plus-one/AI-Marker-Suite",
+        "sources": "https://github.com/five-plus-one/AI-Marker-Suite/tree/6d852ca3",
+        "license": "GPL-3.0",
+        "builtAt": "2026-12-06T09:32:14.004Z",
+        "compat": {
+          "app": ">=1.1.12 <2.0.0"
+        },
+        "minApp": "1.1.12",
+        "bytes": 1963631,
+        "sha256": "7ae7c80fa4dd6157d5158cbc0d9cef38f0d9a43e3a1c2a509549d7d24527e460",
+        "url": "https://raw.githubusercontent.com/fuyao666555/AI-Marker-Suite/dev/adapters/1.21.43.22/program.js",
+        "notes": "同步上游 #720：修复小闲阅卷括号题号的答题卡识别",
+        "platforms": {
+          "count": 64,
+          "changed": [
+            "xiaoxianai"
+          ]
+        }
+      },
       {
         "adapters": "1.21.43.21",
         "commit": "863c0c260e8869eb8ba5a49094a60c6ef294d409",
@@ -32,6 +54,6 @@
   "sig": {
     "alg": "ed25519",
     "keyId": "k1",
-    "value": "YMtfEt5asJTTefURVCB4wiX/tM11jYOBqitoFzCCmANmpTMRCOAvGJWh+eMveuPFglaPqXDOlD4RkvBTsOc8CA=="
+    "value": "ymYMEe5x/EGhid+ky58Fs0cnoMWcpH5UHXDMyAfFPals4rT67e3LHVvwQWAHQ68bczizuyipw6AyFGyxvgr5CQ=="
   }
 }
