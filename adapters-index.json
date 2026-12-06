@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "payload": {
+    "channel": "stable",
+    "generatedAt": "2026-12-06T08:48:24.045Z",
+    "keyId": "k1",
+    "latest": "1.21.43.21",
+    "minApp": "1.1.10",
+    "releases": [
+      {
+        "adapters": "1.21.43.21",
+        "commit": "863c0c260e8869eb8ba5a49094a60c6ef294d409",
+        "upstream": "https://github.com/five-plus-one/AI-Marker-Suite",
+        "sources": "https://github.com/five-plus-one/AI-Marker-Suite/tree/863c0c26",
+        "license": "GPL-3.0",
+        "builtAt": "2026-12-06T08:48:24.022Z",
+        "compat": {
+          "app": ">=1.1.10 <2.0.0"
+        },
+        "minApp": "1.1.10",
+        "bytes": 1963698,
+        "sha256": "6d2b75dd1161c4b11f2cdffb31bd7f70c5ed8f7b67f5b8f7ae749c8e2c12c459",
+        "url": "https://raw.githubusercontent.com/fuyao666555/AI-Marker-Suite/dev/adapters/1.21.43.21/program.js",
+        "notes": "",
+        "platforms": {
+          "count": 64,
+          "changed": []
+        }
+      }
+    ]
+  },
+  "sig": {
+    "alg": "ed25519",
+    "keyId": "k1",
+    "value": "YMtfEt5asJTTefURVCB4wiX/tM11jYOBqitoFzCCmANmpTMRCOAvGJWh+eMveuPFglaPqXDOlD4RkvBTsOc8CA=="
+  }
+}
